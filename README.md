@@ -1,4 +1,4 @@
-# Next.js SaaS Starter
+# ReloadMenu
 
 This is a starter template for building a SaaS application using **Next.js** with support for authentication, Stripe integration for payments, and a dashboard for logged-in users.
 
@@ -6,7 +6,7 @@ This is a starter template for building a SaaS application using **Next.js** wit
 
 ## Features
 
-- Marketing landing page (`/`) with animated Terminal element
+- Landing page pública em HTML, CSS e JavaScript vanilla
 - Pricing page (`/pricing`) which connects to Stripe Checkout
 - Dashboard pages with CRUD operations on users/teams
 - Basic RBAC with Owner and Member roles
